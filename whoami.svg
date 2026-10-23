@@ -1,0 +1,131 @@
+<svg viewBox="0 0 900 320" width="100%" height="320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="panelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+
+    <linearGradient id="neonBorderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="50%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+
+    <filter id="glowSub" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="panelClip">
+      <rect x="6" y="6" width="888" height="308" rx="14" />
+    </clipPath>
+
+    <clipPath id="typingMachine">
+      <rect id="typingRect" x="160" y="-15" width="0" height="25" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .font-mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .ps-path { fill: #3b82f6; font-weight: bold; }
+    .ps-cmd { fill: #f8fafc; }
+    .key { fill: #c084fc; font-weight: bold; }
+    .val { fill: #93c5fd; }
+    
+    .cursor {
+      fill: rgba(59,131,246,0.555);
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .neon-run {
+      fill: none;
+      stroke: url(#neonBorderGrad);
+      stroke-width: 2.5;
+      stroke-dasharray: 350 2018;
+      stroke-dashoffset: 2368;
+      filter: url(#neonGlow);
+      animation: runBorder 4s infinite linear;
+    }
+    @keyframes runBorder {
+      to { stroke-dashoffset: 0; }
+    }
+
+    #typingRect {
+      animation: typeAnim 1.8s steps(28) 0.4s forwards;
+    }
+    @keyframes typeAnim {
+      from { width: 0px; }
+      to { width: 230px; }
+    }
+
+    .line1 { opacity: 0; animation: showOnce 0.5s ease-out 2.2s forwards;}
+    .line2 { opacity: 0; animation: showOnce 0.5s ease-out 2.7s forwards;}
+    .line3 { opacity: 0; animation: showOnce 0.5s ease-out 3.2s forwards;}
+    .line4 { opacity: 0; animation: showOnce 0.5s ease-out 3.7s forwards;}
+    .line5 { opacity: 0; animation: showOnce 0.5s ease-out 4.2s forwards;}
+    .line6 {opacity: 0; animation: showOnce 0.5s ease-out 4.7s forwards;}
+
+    @keyframes showOnce {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <rect x="6" y="6" width="888" height="308" rx="14" fill="url(#panelGrad)" />
+
+  <g clip-path="url(#panelClip)">
+    <rect x="6" y="6" width="888" height="38" fill="#161b22" />
+    <line x1="6" y1="44" x2="894" y2="44" stroke="#30363d" stroke-width="1" />
+  </g>
+
+  <text x="28" y="29" class="font-mono" font-size="11" fill="#64748b">PROBLEMS 4</text>
+  <text x="115" y="29" class="font-mono" font-size="11" fill="#64748b">OUTPUT</text>
+  <text x="190" y="29" class="font-mono" font-size="11" fill="#64748b">DEBUG CONSOLE</text>
+  <text x="320" y="29" class="font-mono" font-size="11" font-weight="bold" fill="#ffffff">TERMINAL</text>
+  <line x1="315" y1="38" x2="383" y2="38" stroke="#3b82f6" stroke-width="2" />
+  <text x="415" y="29" class="font-mono" font-size="11" fill="#64748b">PORTS</text>
+
+  <circle cx="832" cy="25" r="3.5" fill="#34d399" />
+  <text x="842" y="29" class="font-mono" font-size="11" fill="#64748b">pwsh</text>
+
+  <rect x="6" y="6" width="888" height="308" rx="14" fill="none" stroke="#8b5cf6" stroke-opacity="0.4" stroke-width="1.5" filter="url(#glowSub)" />
+  <rect x="6" y="6" width="888" height="308" rx="14" class="neon-run" />
+
+  <g transform="translate(28, 72)" class="font-mono" font-size="12">
+    <text x="0" y="0" class="ps-path">PS C:\Users\Arthur\Dev></text>
+    <text x="160" y="0" class="ps-cmd" clip-path="url(#typingMachine)">py arthur_chabot.py --whoami</text>
+
+    <text x="0" y="30" class="line1">
+      <tspan class="key">> Name     :</tspan> <tspan class="val">Arthur Chabot</tspan>
+    </text>
+    <text x="0" y="52" class="line2">
+      <tspan class="key">> Status   :</tspan> <tspan class="val">Computer Engineering Student @ESAIP</tspan>
+    </text>
+    <text x="0" y="74" class="line3">
+      <tspan class="key">> Focus    :</tspan> <tspan class="val">Machine Learning, Web Development, Android Development...</tspan>
+    </text>
+    <text x="0" y="96" class="line4">
+      <tspan class="key">> Location :</tspan> <tspan class="val">France • Open to opportunities</tspan>
+    </text>
+    <text x="0" y="118" class="line5">
+      <tspan class="key">> Offline  :</tspan> <tspan class="val">Hiking 🏔️ • Coop-Survival Video Games • Any music style</tspan>
+    </text>
+
+    <g class="line6">
+      <text x="0" y="158" class="ps-path">PS C:\Users\Arthur\Dev></text>
+      <rect x="160" y="146" width="8" height="15" class="cursor" />
+    </g>
+  </g>
+</svg>
