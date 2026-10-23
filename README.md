@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**Arthurchbt35/Arthurchbt35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hello there, I'm Arthur Chabot, Enginering student
+<div align="center">
+  <img src="./whoami.svg" width="100%" alt="" />
+  <br/><br/>
+  
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arthurchbt35&theme=tokyonight&hide_border=true&background=0D1117&stroke=30363D&ring=8B5CF6&fire=3B82F6&currStreakNum=FFFFFF&sideNums=60A5FA&currStreakLabel=A78BFA&sideLabels=94A3B8&dates=64748B" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arthurchbt35&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=a78bfa&text_color=e2e8f0" width="49%" />
+  <br/><br/>
+  <sub>Still in building</sub>
+</div>
