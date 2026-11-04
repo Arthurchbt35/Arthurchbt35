@@ -8,4 +8,4 @@
   <br/><br/>
   <sub>Still in building</sub>
 </div>
-![Spotify](https://ton-projet.vercel.app/api/spotify
+![Spotify]([https://ton-projet.vercel.app/api/spotify](https://novatorem-mu-drab.vercel.app/api/spotify)
