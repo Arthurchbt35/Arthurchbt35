@@ -8,4 +8,8 @@
   <br/><br/>
   <sub>Still in building</sub>
 </div>
-![Spotify]([https://ton-projet.vercel.app/api/spotify](https://novatorem-mu-drab.vercel.app/api/spotify)
+<div align="center">
+  <a href="https://open.spotify.com" target="_blank">
+    <img src="https://novatorem-mu-drab.vercel.app/api/spotify?background_color=0d1117&border_color=30363d" alt="Spotify Now Playing" width="450" />
+  </a>
+</div>
